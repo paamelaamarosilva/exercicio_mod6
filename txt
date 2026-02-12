@@ -1,0 +1,21 @@
+Algoritmo "Rotina_ao_Acordar"
+
+Inicio
+
+   Escreva("O despertador tocou")
+   Escreva("Estou com sono? (verdadeiro/falso)")
+   Leia(sono)
+
+   Se sono = verdadeiro entao
+      Escreva("Apertar soneca e dormir mais 5 minutos")
+   Senao
+      Escreva("Levantar da cama")
+   FimSe
+
+   Escreva("Ir ao banheiro")
+   Escreva("Escovar os dentes")
+   Escreva("Tomar banho")
+   Escreva("Se vestir")
+   Escreva("Tomar café da manhã")
+   Escreva("Sair para o trabalho ou estudo")
+
